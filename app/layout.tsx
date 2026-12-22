@@ -23,10 +23,10 @@ export const metadata: Metadata = {
     siteName: "s.pcstyle.dev",
     images: [
       {
-        url: "https://og.pcstyle.dev/api/og?title=LINK%20SHORTENER&subtitle=Cybernetic%20URL%20Compression&icon=link&theme=magenta",
+        url: "https://s.pcstyle.dev/og.png",
         width: 1200,
         height: 630,
-        alt: "s.pcstyle.dev",
+        alt: "short, with aurora light rising from the letters: long link in. short link out.",
       },
     ],
     locale: "en_US",
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "~/s · pcstyle",
     description: "short links for pcstyle.dev.",
-    images: ["https://og.pcstyle.dev/api/og?title=LINK%20SHORTENER&subtitle=Cybernetic%20URL%20Compression&icon=link&theme=magenta"],
+    images: ["https://s.pcstyle.dev/og.png"],
   },
 };
 
